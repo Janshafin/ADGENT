@@ -1,3 +1,7 @@
+<a href="https://github.com/Janshafin"><img src="docs/klein-plate.webp" width="100%" alt="Lot 05, ADGENT. Plaster offers ride along a feed; one lifts as the shopper approves payment and turns gold, the only offer the merchant pays for."></a>
+
+<sub>Lot 05 in <a href="https://github.com/Janshafin">Jan Shafin’s works</a> · Deployed demo · PayPal simulator without sandbox keys</sub>
+
 # ADGENT: PayPal Ads for the AI-shopping era
 
 > **When AI does the shopping, who sees the ads?**
